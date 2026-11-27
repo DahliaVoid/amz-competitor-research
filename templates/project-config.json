@@ -1,0 +1,58 @@
+{
+  "skill_version": "1.0",
+  "project": {
+    "name": null,
+    "business_question": null,
+    "category": null,
+    "platforms": [],
+    "markets": [],
+    "currency": null,
+    "target_user": null,
+    "use_cases": [],
+    "candidate_product": null
+  },
+  "execution": {
+    "stage": null,
+    "data_mode": null,
+    "external_collection_allowed": null,
+    "user_sources": [],
+    "allowed_sources": [],
+    "scope_exclusions": [],
+    "deliverable_format": null,
+    "deadline": null
+  },
+  "analysis": {
+    "window_start": null,
+    "window_end": null,
+    "sample_frame": null,
+    "analysis_unit": null,
+    "sales_metric": null,
+    "price_basis": null,
+    "share_metrics": [],
+    "new_product_window": null,
+    "competitor_selection_rule": null,
+    "price_band_rule": null,
+    "tag_dictionary_version": null
+  },
+  "economics": {
+    "currency": null,
+    "tax_basis": null,
+    "target_profit_metric": null,
+    "target_profit_value": null,
+    "target_price": null,
+    "cost_inputs_available": [],
+    "approved_assumptions": [],
+    "scenario_rules": null
+  },
+  "confirmation": {
+    "resolved_decisions": [],
+    "required_questions": [],
+    "blocked_modules": [],
+    "independent_work": []
+  },
+  "presentation": {
+    "business_only": true,
+    "show_material_uncertainty_next_to_results": true,
+    "include_internal_audit_by_default": false
+  }
+}
